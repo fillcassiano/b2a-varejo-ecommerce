@@ -1,0 +1,9 @@
+fornecedor_id,nome,prazo_prometido_dias,condicao_pagamento,pedido_minimo_reais,atraso_medio_dias,entregas_atrasadas_pct
+F01,Vetor Têxtil Ltda,7,30 dias,800.00,0.8,10
+F02,Malhas do Sul SA,10,28 dias,1200.00,1.2,15
+F03,Denim Prime Confecções,12,30/60 dias,1500.00,3.6,45
+F04,Calçados Serra Azul,9,30 dias,1000.00,0.5,5
+F05,Acessórios Prisma,6,à vista,400.00,0.9,12
+F06,Festa & Gala Confecções,14,30/60/90 dias,2000.00,4.1,52
+F07,Basics Brasil Têxtil,5,à vista,600.00,0.4,8
+F08,Inverno Sul Malhas,11,30 dias,900.00,1.6,20

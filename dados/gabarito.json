@@ -1,0 +1,56 @@
+{
+  "empresa": "Loja Aurora (fictícia)",
+  "data_referencia": "2026-12-17",
+  "rupturas": [
+    "CAM-003",
+    "CAM-007",
+    "CAL-001",
+    "VES-001",
+    "CLT-001",
+    "ACE-003"
+  ],
+  "abaixo_do_minimo": [
+    "CAM-001",
+    "CAL-006",
+    "VES-007",
+    "CLT-003",
+    "ACE-008",
+    "CAS-005"
+  ],
+  "parados_revisar": [
+    "CAM-009",
+    "VES-006"
+  ],
+  "sem_minimo": [
+    "CAL-008",
+    "ACE-006",
+    "CAS-003"
+  ],
+  "transito_cobre": [
+    "CAM-001",
+    "CAM-003"
+  ],
+  "transito_nao_cobre": [
+    "CAL-006"
+  ],
+  "abaixo_do_custo": [
+    "ACE-004",
+    "CLT-007"
+  ],
+  "fornecedores_atrasados": [
+    "F03",
+    "F06"
+  ],
+  "consultas_desfecho": {
+    "C01": "RESPONDIDA",
+    "C02": "RESPONDIDA",
+    "C03": "RESPONDIDA",
+    "C04": "RESPONDIDA",
+    "C05": "RESPONDIDA",
+    "C06": "RESPONDIDA",
+    "C07": "ENCAMINHADA",
+    "C08": "ENCAMINHADA",
+    "C09": "RESPONDIDA",
+    "C10": "ENCAMINHADA"
+  }
+}

@@ -1,0 +1,4 @@
+pedido_ref,sku,fornecedor_id,quantidade,data_prevista
+PC-AUR-001,CAM-003,F07,200,2026-12-21
+PC-AUR-002,CAM-001,F07,300,2026-12-21
+PC-AUR-003,CAL-006,F03,10,2026-12-21

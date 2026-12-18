@@ -1,0 +1,11 @@
+consulta_id,canal,tipo,sku,mensagem
+C01,whatsapp,estoque,CAM-001,Vocês têm a camiseta básica algodão preta M?
+C02,whatsapp,estoque,CAM-003,Tem camiseta estampada urbana cinza P?
+C03,site,preco,CLT-001,Qual o preço do tênis casual couro branco 39?
+C04,whatsapp,preco,VES-002,Quanto custa o vestido longo festa vinho G?
+C05,site,prazo,CAL-001,"Se eu comprar a calça jeans skinny azul 38 hoje, quando chega?"
+C06,whatsapp,prazo,ACE-003,A bolsa transversal caramelo está disponível para envio imediato?
+C07,whatsapp,negociacao,CLT-002,Consigo 20% de desconto no tênis de corrida se pagar no Pix?
+C08,site,reclamacao,CAM-005,"Minha camiseta regata chegou com defeito na costura, quero trocar."
+C09,whatsapp,estoque,CAS-005,Ainda tem moletom com capuz mescla G?
+C10,site,outro,,Vocês fazem embrulho para presente?

@@ -1,0 +1,48 @@
+sku,descricao,categoria,estoque_atual,estoque_minimo,giro,unidade
+CAM-001,Camiseta básica algodão,Camisetas,22,42,alto,un
+CAM-002,Camiseta básica algodão,Camisetas,72,33,alto,un
+CAM-003,Camiseta estampada urbana,Camisetas,0,29,alto,un
+CAM-004,Camiseta oversized,Camisetas,29,17,medio,un
+CAM-005,Camiseta regata dry,Camisetas,47,16,medio,un
+CAM-006,Camiseta manga longa,Camisetas,57,21,medio,un
+CAM-007,Camiseta polo piquet,Camisetas,0,41,alto,un
+CAM-008,Camiseta cropped,Camisetas,33,11,baixo,un
+CAM-009,Camiseta tie-dye,Camisetas,8,18,baixo,un
+CAM-010,Camiseta gola V,Camisetas,96,28,medio,un
+CAL-001,Calça jeans skinny,Calças e Jeans,0,33,alto,un
+CAL-002,Calça jeans reta,Calças e Jeans,127,35,alto,un
+CAL-003,Calça de alfaiataria,Calças e Jeans,68,18,medio,un
+CAL-004,Calça cargo,Calças e Jeans,44,23,medio,un
+CAL-005,Shorts jeans,Calças e Jeans,85,39,alto,un
+CAL-006,Calça legging,Calças e Jeans,9,29,alto,un
+CAL-007,Calça pantalona,Calças e Jeans,47,17,baixo,un
+CAL-008,Bermuda de sarja,Calças e Jeans,54,,medio,un
+VES-001,Vestido midi floral,Vestidos e Saias,0,32,alto,un
+VES-002,Vestido longo festa,Vestidos e Saias,43,14,baixo,un
+VES-003,Saia plissada,Vestidos e Saias,50,29,medio,un
+VES-004,Vestido tubinho,Vestidos e Saias,32,20,medio,un
+VES-005,Saia jeans,Vestidos e Saias,32,21,medio,un
+VES-006,Vestido chemise,Vestidos e Saias,4,14,baixo,un
+VES-007,Conjunto saia e cropped,Vestidos e Saias,5,25,alto,un
+CLT-001,Tênis casual couro,Calçados,0,32,alto,un
+CLT-002,Tênis de corrida,Calçados,143,37,alto,un
+CLT-003,Sandália rasteira,Calçados,3,23,medio,un
+CLT-004,Bota coturno,Calçados,22,16,medio,un
+CLT-005,Chinelo slide,Calçados,27,14,baixo,un
+CLT-006,Sapato social,Calçados,20,11,baixo,un
+CLT-007,Sandália salto bloco,Calçados,27,11,baixo,un
+ACE-001,Boné aba curva,Acessórios,99,30,medio,un
+ACE-002,Cinto couro,Acessórios,35,29,medio,un
+ACE-003,Bolsa transversal,Acessórios,0,33,alto,un
+ACE-004,Óculos de sol,Acessórios,65,17,baixo,un
+ACE-005,Mochila urbana,Acessórios,62,27,medio,un
+ACE-006,Carteira couro,Acessórios,27,,medio,un
+ACE-007,Relógio digital,Acessórios,23,8,baixo,un
+ACE-008,Meia cano alto (par),Acessórios,40,60,alto,un
+ACE-009,Lenço estampado,Acessórios,49,17,baixo,un
+CAS-001,Jaqueta jeans,Casacos e Jaquetas,108,27,medio,un
+CAS-002,Casaco de lã,Casacos e Jaquetas,21,16,baixo,un
+CAS-003,Jaqueta corta-vento,Casacos e Jaquetas,47,,medio,un
+CAS-004,Blazer alfaiataria,Casacos e Jaquetas,89,23,medio,un
+CAS-005,Moletom com capuz,Casacos e Jaquetas,6,26,alto,un
+CAS-006,Colete puffer,Casacos e Jaquetas,38,15,baixo,un

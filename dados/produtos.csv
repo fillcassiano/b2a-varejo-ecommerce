@@ -1,0 +1,48 @@
+sku,descricao,categoria,variacao,custo,preco_venda,estoque_minimo,fornecedor_id
+CAM-001,Camiseta básica algodão,Camisetas,Preta M,18.9,38.74,42,F07
+CAM-002,Camiseta básica algodão,Camisetas,Branca G,18.9,38.74,33,F07
+CAM-003,Camiseta estampada urbana,Camisetas,Cinza P,24.5,50.22,29,F07
+CAM-004,Camiseta oversized,Camisetas,Areia M,27.9,54.4,17,F07
+CAM-005,Camiseta regata dry,Camisetas,Azul G,16.4,31.98,16,F07
+CAM-006,Camiseta manga longa,Camisetas,Verde M,29.9,58.3,21,F07
+CAM-007,Camiseta polo piquet,Camisetas,Marinho P,34.9,71.54,41,F07
+CAM-008,Camiseta cropped,Camisetas,Rosa M,21.9,40.52,11,F07
+CAM-009,Camiseta tie-dye,Camisetas,Multicor G,26.9,49.77,18,F07
+CAM-010,Camiseta gola V,Camisetas,Preta P,22.9,44.65,28,F07
+CAL-001,Calça jeans skinny,Calças e Jeans,Azul 38,54.9,112.54,33,F03
+CAL-002,Calça jeans reta,Calças e Jeans,Preta 40,57.9,118.69,35,F03
+CAL-003,Calça de alfaiataria,Calças e Jeans,Cinza 38,62.0,120.9,18,F03
+CAL-004,Calça cargo,Calças e Jeans,Verde 42,58.5,114.08,23,F03
+CAL-005,Shorts jeans,Calças e Jeans,Azul 36,39.9,81.79,39,F03
+CAL-006,Calça legging,Calças e Jeans,Preta M,29.9,61.29,29,F03
+CAL-007,Calça pantalona,Calças e Jeans,Areia G,64.9,120.07,17,F03
+CAL-008,Bermuda de sarja,Calças e Jeans,Caqui 40,42.9,83.66,17,F03
+VES-001,Vestido midi floral,Vestidos e Saias,Floral M,69.9,143.29,32,F06
+VES-002,Vestido longo festa,Vestidos e Saias,Vinho G,119.9,221.82,14,F06
+VES-003,Saia plissada,Vestidos e Saias,Preta M,49.9,97.3,29,F06
+VES-004,Vestido tubinho,Vestidos e Saias,Preto P,79.9,155.81,20,F06
+VES-005,Saia jeans,Vestidos e Saias,Azul 38,45.9,89.5,21,F06
+VES-006,Vestido chemise,Vestidos e Saias,Branco G,84.9,157.07,14,F06
+VES-007,Conjunto saia e cropped,Vestidos e Saias,Lilás M,74.9,153.54,25,F06
+CLT-001,Tênis casual couro,Calçados,Branco 39,129.9,266.3,32,F04
+CLT-002,Tênis de corrida,Calçados,Preto 42,149.9,307.29,37,F04
+CLT-003,Sandália rasteira,Calçados,Nude 37,59.9,116.8,23,F04
+CLT-004,Bota coturno,Calçados,Preta 40,169.9,331.31,16,F04
+CLT-005,Chinelo slide,Calçados,Preto 41,34.9,64.56,14,F04
+CLT-006,Sapato social,Calçados,Marrom 41,139.9,258.81,11,F04
+CLT-007,Sandália salto bloco,Calçados,Dourada 36,89.9,82.71,11,F04
+ACE-001,Boné aba curva,Acessórios,Preto U,24.9,48.55,30,F05
+ACE-002,Cinto couro,Acessórios,Marrom 95,32.9,64.16,29,F05
+ACE-003,Bolsa transversal,Acessórios,Caramelo U,79.9,163.79,33,F05
+ACE-004,Óculos de sol,Acessórios,Tartaruga U,44.9,41.31,17,F05
+ACE-005,Mochila urbana,Acessórios,Preta U,99.9,194.81,27,F05
+ACE-006,Carteira couro,Acessórios,Preta U,54.9,107.05,19,F05
+ACE-007,Relógio digital,Acessórios,Preto U,89.9,166.32,8,F05
+ACE-008,Meia cano alto (par),Acessórios,Branca U,9.9,20.29,60,F05
+ACE-009,Lenço estampado,Acessórios,Floral U,19.9,36.81,17,F05
+CAS-001,Jaqueta jeans,Casacos e Jaquetas,Azul M,109.9,214.31,27,F08
+CAS-002,Casaco de lã,Casacos e Jaquetas,Cinza G,159.9,295.81,16,F08
+CAS-003,Jaqueta corta-vento,Casacos e Jaquetas,Preta P,94.9,185.06,15,F08
+CAS-004,Blazer alfaiataria,Casacos e Jaquetas,Preto M,139.9,272.81,23,F08
+CAS-005,Moletom com capuz,Casacos e Jaquetas,Mescla G,69.9,143.29,26,F08
+CAS-006,Colete puffer,Casacos e Jaquetas,Verde M,119.9,221.82,15,F08

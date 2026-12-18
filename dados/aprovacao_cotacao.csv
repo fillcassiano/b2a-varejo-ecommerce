@@ -1,0 +1,11 @@
+sku,decisao,quantidade_aprovada,observacao
+ACE-003,APROVADO,,simulação de aprovação para validação do piloto
+CAL-001,APROVADO,,simulação de aprovação para validação do piloto
+CAM-007,APROVADO,60,quantidade reduzida pelo humano nesta rodada (simulação)
+CLT-001,APROVADO,,simulação de aprovação para validação do piloto
+VES-001,APROVADO,,simulação de aprovação para validação do piloto
+CAS-005,APROVADO,,simulação de aprovação para validação do piloto
+VES-007,APROVADO,,simulação de aprovação para validação do piloto
+CAL-006,APROVADO,,simulação de aprovação para validação do piloto
+CLT-003,APROVADO,,simulação de aprovação para validação do piloto
+ACE-008,RECUSADO,,adiado pelo humano nesta rodada (simulação)
