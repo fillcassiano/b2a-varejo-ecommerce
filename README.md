@@ -1,10 +1,10 @@
 # Projeto Varejo e E-commerce: Empresa de Agentes de IA (B2A)
 
-**Conceito:** a B2A cria agentes de IA que as empresas **contratam** para
-trabalhar dentro delas, como funcionários digitais. Este projeto constrói e
-valida, primeiro dentro de casa, a operação de uma loja de varejo (física +
-e-commerce) rodada pela cadeia principal de agentes do segmento, para só
-depois vender o mesmo pacote, já provado, a clientes reais.
+**Conceito:** a B2A é um projeto pessoal de Felipe Cassiano Vieira que
+desenha agentes de IA para trabalhar dentro das empresas, como funcionários
+digitais. Este projeto constrói e valida a operação de uma loja de varejo
+(física + e-commerce) rodada pela cadeia principal de agentes do segmento,
+como estudo prático e peça de portfólio.
 
 **Empresa-modelo: Loja Aurora, fictícia do início ao fim.** Todos os dados
 deste repositório são **sintéticos**, gerados por script para teste
